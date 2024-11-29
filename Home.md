@@ -7,6 +7,6 @@ The screen size is optimised for displays of 800x480 with colordepth of 16 color
 Sdrberry need a audio adapter with microphone to operate, most easy is a USB Audio adapter. Most cheap audio adapters work fine. Myself I use a UGREEN USDB audio adapter. 
 If you put your raspberry pi with sdr tranceiver in a metal box, it is wise to use an audio transformer to isolate the microphone input. 
 
-
+Sdrberry uses SoapySDR to connect to the SDR tranceiver you use. If you are using multiple SDR software packages like pihpsdr make sure it also uses SoapySDR or check before using Sdrberry that SoapySDR can use the SDR device. (See page for Radioberry)
 
  
