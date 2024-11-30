@@ -1,4 +1,4 @@
-To check the correct installation of SoapySDR you can use the SoapySDUtil utility.
+To check the correct installation of SoapySDR you can use the SoapySDRUtil utility.
 ```
 pi@pi2:~ $ SoapySDRUtil -probe
 ######################################################
