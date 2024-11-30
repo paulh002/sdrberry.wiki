@@ -89,3 +89,9 @@ pi@pi2:~ $ dmesg |grep radioberry
 [    9.239814] inside loading_radioberry_gateware function
 [   29.537463] inside radioberry_open function
 ```
+
+If you have installed the radioberry driver directly from pa3gsb github repository be sure you switch off the firmware (that simulates the hpsdr protocol) demon. By executing the following commands:
+```
+sudo systemctl stop radioberry
+sudo systemctl disable radioberry
+```
