@@ -47,5 +47,5 @@ Some SDR drivers need sudo to gain access to the device.
 To suppress the log file (like for normal operation) use:
 ```
 sdrberry >/dev/null 2>&1
-``
+```
 
