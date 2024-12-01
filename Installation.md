@@ -18,4 +18,12 @@ chmod +x sdrstart.sh
 sudo reboot
 ```
 Now sdrberry should start after reboot. The sdrstart.sh script waits 15 seeconds for the radioberry driver to upload the gateware.
+The content of sdrstart.sh is:
+```
+#!/bin/bash
+
+sleep 15
+sudo /usr/local/bin/sdrberry >/dev/null 2>&1
+```
+
 
