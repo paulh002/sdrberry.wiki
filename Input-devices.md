@@ -13,3 +13,31 @@ this is configured in sdrberry_config.cfg.
 [CAT]
 USB = "/dev/serial/by-id/usb-Silicon_Labs_CP2102_USB_to_UART_Bridge_Controller_0001-if00-port0"
 ```
+The following CAT commands are supported:
+```
+AB   // Copy VFO-A to VFO-B
+AI   // ( 0 or 1) Turn auto-information on or off
+BA   // Copy VFO-B to VFO-A
+BS   // Band select
+EX   // Menu commands (ignored)
+FA   // Set or request VFO-A frequency
+FB   // Set or request VFO-B frequency
+ID   // Request radio's ID (0650 for the FT-891)
+IF   // Information request/answer
+IS0  // Set or request IF shift
+MD0 // Set or request mode (USB, LSB, CW, etc.)
+NA0  // Request narrow IF shift
+OI   // Opposite Band Information request/answer
+RIC  // Alternate way of asking for split status
+RM   // Read meter
+SH0 // Set or request IF bandwidth
+SM0  // Read S-meter
+ST   // ( 0 - 2) Split mode off, on or on +5KHz up
+SV   // Swap VFOs
+TX   // Set or request transmit/receive status
+FT   // Frequency Tune step frequency + or - X  (It is assumed tranceiver will respond with FA or FB command
+AG   // Set Volume
+RG   // Set rf gain
+GT   // Get command 0 = Max Volume, 1 Max Gain, 2 List bands, 3 List Filter
+IG
+```
