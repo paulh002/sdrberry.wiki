@@ -1,9 +1,29 @@
 Sdrberry supports several input devices:
+* touch
 * Mouse
 * Keyboard
 * Contour ShuttleXress
 * USB CAT interface (Like ESP32)
 * USB Volume controler (cheap Aliexpress volume controler)
+
+Standard touch screens are detected by sdrberry. However nonstandard driver can not always be found. To help sdrberry to find the correct driver
+You can add the driver name to the cfg file. Change the touchscreen entry to the correct driver name.
+Touch xy coordinates can be swapped by setting touch_swap_xy to 0,1,2 or 3
+
+```
+0 no swap
+1 xy swap
+2 x inverted
+3 rotate
+```
+
+```
+[input]
+mouse = "Mouse"
+touch_swap_xy = "0"
+touchscreen = "raspberrypi-ts"
+```
+
 
 Midi is not tested yet. The driver is already present but need some extra development and testing.
 
@@ -41,3 +61,4 @@ RG   // Set rf gain
 GT   // Get command 0 = Max Volume, 1 Max Gain, 2 List bands, 3 List Filter
 IG
 ```
+
