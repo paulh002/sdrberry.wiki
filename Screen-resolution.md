@@ -7,14 +7,25 @@ resolution = "9"
 
 Possible resolutions are
 ```
-0 3840x2160
-1 3200x1800
-2 2560x1440
-3 2048x1080
-4 1920x1080
-5 1600x1200
-6 1280x720
-7 1024x768
-8 800x600
-9 800x480 (default)
+0 800x480 (default)
+1 800x600
+2 1024x768
+3 1280x720
+4 1600x1200
+5 1920x1080
+6 2048x1080
+7 2560x1440
+8 3200x1800
+9 3840x2160
 ```
+
+For Raspberry pi Touch 2 display the screen resolution has to be set to 1280x720 but the screen has to be rotated.
+Also the touch interface need to be rotated. In sdrberry_config.cfg set following options:
+```
+[input]
+touch_swap_xy = "1"
+
+[screen]
+resolution = "3"
+rotation = "1"
+``` 
