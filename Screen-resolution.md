@@ -1,8 +1,9 @@
 The screen resolution can be set in the cfg file (sdrberry_config.cfg)
 
+Default 800x480 DSI display:
 ```
 [screen]
-resolution = "9"
+resolution = "0"
 ```
 
 Possible resolutions are
