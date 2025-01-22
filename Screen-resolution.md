@@ -28,6 +28,6 @@ Also the touch interface need to be rotated, but this is done already by the gra
 touch_swap_xy = "0"
 
 [screen]
-resolution = "3"
+resolution = "4"
 rotation = "1"
 ``` 
