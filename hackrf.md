@@ -2,13 +2,14 @@ The Hackrf only works reliable at higher sampling rates. However the raspberry p
 
 The config below configures the sdrberry to use halfduplex and with a samplerate of 8Mhz which is decimated to 0.5 Mhz 
 The decimation configuration is:
-
+```
 0 = 1
 1 = 2
 2 = 4
 3 = 8
 4 = 16
 5 =32
+```
 
 ```
 [hackrf]
