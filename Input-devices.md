@@ -1,3 +1,5 @@
+# Input devices
+
 Sdrberry supports several input devices:
 * touch
 * Mouse
@@ -27,6 +29,7 @@ touchscreen = "raspberrypi-ts"
 
 Midi is not tested yet. The driver is already present but need some extra development and testing.
 
+## Cat interface
 Sdrberry has implemented a CAT interface based on the FT-891 CAT set but is extended. Sdrberry will check the USB bus if there is a CAT device, 
 this is configured in sdrberry_config.cfg. 
 ```
@@ -61,4 +64,120 @@ RG   // Set rf gain
 GT   // Get command 0 = Max Volume, 1 Max Gain, 2 List bands, 3 List Filter
 IG
 ```
+
+## Testing input devices (touch / mouse)
+Install evtest tool and run evtest.
+
+```
+sudo apt install -y evtest
+sudo evtest
+```
+
+Output should be something like this:
+```
+No device specified, trying to scan all of /dev/input/event*
+Available devices:
+/dev/input/event0:      C-Media Electronics Inc. USB Audio Device
+/dev/input/event1:      Contour Design ShuttleXpress
+/dev/input/event10:     vc4-hdmi-1
+/dev/input/event11:     vc4-hdmi-1 HDMI Jack
+/dev/input/event12:     11-005d Goodix Capacitive TouchScreen
+/dev/input/event2:      Microsoft Microsoft® Nano Transceiver v1.0
+/dev/input/event3:      Microsoft Microsoft® Nano Transceiver v1.0 Mouse
+/dev/input/event4:      Microsoft Microsoft® Nano Transceiver v1.0 Consumer Control
+/dev/input/event5:      Microsoft Microsoft® Nano Transceiver v1.0 Consumer Control
+/dev/input/event6:      Microsoft Microsoft® Nano Transceiver v1.0 System Control
+/dev/input/event7:      pwr_button
+/dev/input/event8:      vc4-hdmi-0
+/dev/input/event9:      vc4-hdmi-0 HDMI Jack
+Select the device event number [0-12]: 12
+Input driver version is 1.0.1
+Input device ID: bus 0x18 vendor 0x416 product 0x38f version 0x1060
+Input device name: "11-005d Goodix Capacitive TouchScreen"
+Supported events:
+  Event type 0 (EV_SYN)
+  Event type 1 (EV_KEY)
+    Event code 59 (KEY_F1)
+    Event code 60 (KEY_F2)
+    Event code 61 (KEY_F3)
+    Event code 62 (KEY_F4)
+    Event code 63 (KEY_F5)
+    Event code 64 (KEY_F6)
+    Event code 125 (KEY_LEFTMETA)
+    Event code 330 (BTN_TOUCH)
+  Event type 3 (EV_ABS)
+    Event code 0 (ABS_X)
+      Value    207
+      Min        0
+      Max      719
+    Event code 1 (ABS_Y)
+      Value    604
+      Min        0
+      Max     1279
+    Event code 47 (ABS_MT_SLOT)
+      Value      0
+      Min        0
+      Max        9
+    Event code 48 (ABS_MT_TOUCH_MAJOR)
+      Value      0
+      Min        0
+      Max      255
+    Event code 50 (ABS_MT_WIDTH_MAJOR)
+      Value      0
+      Min        0
+      Max      255
+    Event code 53 (ABS_MT_POSITION_X)
+      Value      0
+      Min        0
+      Max      719
+    Event code 54 (ABS_MT_POSITION_Y)
+      Value      0
+      Min        0
+      Max     1279
+    Event code 57 (ABS_MT_TRACKING_ID)
+      Value      0
+      Min        0
+      Max    65535
+Properties:
+  Property type 1 (INPUT_PROP_DIRECT)
+Testing ... (interrupt to exit)
+Event: time 1737992459.964306, type 3 (EV_ABS), code 57 (ABS_MT_TRACKING_ID), value 8
+Event: time 1737992459.964306, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 333
+Event: time 1737992459.964306, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 226
+Event: time 1737992459.964306, type 3 (EV_ABS), code 48 (ABS_MT_TOUCH_MAJOR), value 49
+Event: time 1737992459.964306, type 3 (EV_ABS), code 50 (ABS_MT_WIDTH_MAJOR), value 49
+Event: time 1737992459.964306, type 1 (EV_KEY), code 330 (BTN_TOUCH), value 1
+Event: time 1737992459.964306, type 3 (EV_ABS), code 0 (ABS_X), value 333
+Event: time 1737992459.964306, type 3 (EV_ABS), code 1 (ABS_Y), value 226
+Event: time 1737992459.964306, -------------- SYN_REPORT ------------
+Event: time 1737992460.101655, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 334
+Event: time 1737992460.101655, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 231
+Event: time 1737992460.101655, type 3 (EV_ABS), code 0 (ABS_X), value 334
+Event: time 1737992460.101655, type 3 (EV_ABS), code 1 (ABS_Y), value 231
+Event: time 1737992460.101655, -------------- SYN_REPORT ------------
+Event: time 1737992460.125658, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 337
+Event: time 1737992460.125658, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 266
+Event: time 1737992460.125658, type 3 (EV_ABS), code 0 (ABS_X), value 337
+Event: time 1737992460.125658, type 3 (EV_ABS), code 1 (ABS_Y), value 266
+Event: time 1737992460.125658, -------------- SYN_REPORT ------------
+Event: time 1737992460.149657, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 342
+Event: time 1737992460.149657, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 302
+Event: time 1737992460.149657, type 3 (EV_ABS), code 0 (ABS_X), value 342
+Event: time 1737992460.149657, type 3 (EV_ABS), code 1 (ABS_Y), value 302
+Event: time 1737992460.149657, -------------- SYN_REPORT ------------
+Event: time 1737992460.173655, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 350
+Event: time 1737992460.173655, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 337
+Event: time 1737992460.173655, type 3 (EV_ABS), code 0 (ABS_X), value 350
+Event: time 1737992460.173655, type 3 (EV_ABS), code 1 (ABS_Y), value 337
+Event: time 1737992460.173655, -------------- SYN_REPORT ------------
+Event: time 1737992460.197658, type 3 (EV_ABS), code 53 (ABS_MT_POSITION_X), value 354
+Event: time 1737992460.197658, type 3 (EV_ABS), code 54 (ABS_MT_POSITION_Y), value 359
+Event: time 1737992460.197658, type 3 (EV_ABS), code 0 (ABS_X), value 354
+Event: time 1737992460.197658, type 3 (EV_ABS), code 1 (ABS_Y), value 359
+Event: time 1737992460.197658, -------------- SYN_REPORT ------------
+```
+
+
+
+
 
