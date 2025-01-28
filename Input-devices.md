@@ -17,15 +17,18 @@ Touch xy coordinates can be swapped by setting touch_swap_xy to 0,1,2 or 3
 1 xy swap
 2 x inverted
 3 rotate
+4 xy swap + rotate
 ```
 
 ```
 [input]
 mouse = "Mouse"
 touch_swap_xy = "0"
+touch_debug = "0"
 touchscreen = "raspberrypi-ts"
 ```
 
+To check the touch screen xy coordinates set touch_debug = 1. The xy coordinates will be printed to stdout.
 
 Midi is not tested yet. The driver is already present but need some extra development and testing.
 
