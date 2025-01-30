@@ -32,6 +32,18 @@ To check the touch screen xy coordinates set touch_debug = 1. The xy coordinates
 
 Midi is not tested yet. The driver is already present but need some extra development and testing.
 
+## Mouse
+
+The mouse can be very slow in response to movement. To fix this add to the end of cmdline.txt
+
+```
+usbhid.mousepoll=2 
+```
+The complete line shoudl look something like this (example from raspberry pi5, but this also works for pi4)
+```
+console=serial0,115200 console=tty1 root=PARTUUID=fb78368c-02 rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles cfg80211.ieee80211_regdom=NL usbhid.mousepoll=2 
+```
+
 ## Cat interface
 Sdrberry has implemented a CAT interface based on the FT-891 CAT set but is extended. Sdrberry will check the USB bus if there is a CAT device, 
 this is configured in sdrberry_config.cfg. 
