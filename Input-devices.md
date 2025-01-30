@@ -34,7 +34,7 @@ Midi is not tested yet. The driver is already present but need some extra develo
 
 ## Mouse
 
-The mouse can be very slow in response to movement. To fix this add to the end of cmdline.txt
+The mouse can be very slow in response to movement. To fix this add to the end of cmdline.txt (/boot/firmware/cmdline.txt)
 
 ```
 usbhid.mousepoll=2 
