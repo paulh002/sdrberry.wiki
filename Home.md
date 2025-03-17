@@ -3,7 +3,7 @@ In this wiki I want to list several tips in solving common problems.
 
 The most easy approach is to install sdrberry on a clean raspberry pi 64 bits Operating system.
 I use myself a high quality USB stick from samsung, like the FIT Plus 64 GB. These are very reliable compared to SD cards which will fail most of the times.
-The screen size is optimised for displays of 800x480 with colordepth of 16 colors. This can be changed but need some changes in the source code depending on the display used.
+The screen size is optimised for displays of 800x480 with colordepth of 16 colors or 1280 x 720 32 bit colors for Pi Touch2. This can be changed in the configuration file depending on the display used.
 Sdrberry need an audio adapter with microphone to operate, most easy is an USB Audio adapter. Most cheap audio adapters work fine. Myself I use a UGREEN USB audio adapter. 
 If you put your raspberry pi with sdr tranceiver in a metal box, it is wise to use an audio transformer to isolate the microphone input. 
 
