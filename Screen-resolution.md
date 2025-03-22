@@ -31,3 +31,18 @@ touch_swap_xy = "0"
 resolution = "4"
 rotation = "1"
 ``` 
+
+
+You can check the display color settings by issuing fbset command
+```
+pi@pi6:~ $ fbset
+
+mode "720x1280"
+    geometry 720 1280 720 1280 32
+    timings 0 0 0 0 0 0 0
+    rgba 8/16,8/8,8/0,0/0
+endmode
+```
+
+The old PI 7 inch and much of the 5 inch displays have 16 bits (DSI), but some can have 32 bits.
+If you have a 800x480 display with 32 bits use the DSI32 option in the install script
