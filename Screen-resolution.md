@@ -45,4 +45,4 @@ endmode
 ```
 
 The old PI 7 inch and much of the 5 inch displays have 16 bits (DSI), but some can have 32 bits.
-If you have a 800x480 display with 32 bits use the DSI32 option in the install script
+If you have a 800x480 display with 32 bits change the colordeth to 32 in lv_conf.h
