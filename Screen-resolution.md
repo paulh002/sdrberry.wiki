@@ -31,7 +31,8 @@ touch_swap_xy = "0"
 resolution = "4"
 rotation = "1"
 ``` 
-
+rotation 1 = 270 degrees rotation
+rotation 3 = 90 degrees rotation
 
 You can check the display color settings by issuing fbset command
 ```
