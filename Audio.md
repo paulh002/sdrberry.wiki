@@ -28,3 +28,9 @@ To test the audio device you can generate a tone
 ```
 ffplay -ar 48000 -f lavfi -i "sine=frequency=1000" -nodisp
 ```
+
+edit sdrberry_setting.cfg with prefered device
+```
+[Audio]
+device = "USB Audio Device"
+```
