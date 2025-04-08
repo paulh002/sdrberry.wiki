@@ -16,4 +16,4 @@ mode = {"lsb", "lsb", "lsb", "lsb", "usb", "usb", "usb", "usb", "usb", "usb", "u
 ```
 
 In the i2c section it is possible to configure the i2c commands to switch a bandfilter.
-The i2c entries can be configured in the settings tab page in the GUI
+The i2c entries can be configured in the settings tab page in the GUI.
