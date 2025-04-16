@@ -1,4 +1,7 @@
-Sdrberry needs an external USB audio device to function correctly. To check the status of the audio devices you can use aplay.
+Sdrberry needs an external USB audio device to function correctly as a transceiver. 
+To check the status of the audio devices you can use aplay.
+The build in headphone adapter and output only audio cards also work, but the transmit functionality is then switched off. (Also for wsjtx).
+
 ```
 pi@pi2:~ $ aplay -l
 **** List of PLAYBACK Hardware Devices ****
