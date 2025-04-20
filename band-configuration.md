@@ -1,10 +1,11 @@
 In sdrberry_settings.cfg are the ham bands preconfigured. The bands follow the Dutch bandplans, but can be easily changed.
 In the section [band] of sdrberry_settings.cfg are the high and low extremes of each band configured.
 The entries labels and meters is used to display the band in the band pane in the GUI.
-Each band can be displayed in meters, centimeters, or milimeters if you like. This can be configured.
-Important is that each row (f_high, f_low, ..) have the same amount of entries.
+Each band can be displayed in meters, centimeters, or milimeters if you like. This can be configured in the Band page when you scroll down.
+When you edit the cfg file directly it is important that each row (f_high, f_low, ..) have the same amount of entries.
 The mode entry is used to switch the mode of the receiver when switching between bands.
 
+![image](https://github.com/user-attachments/assets/66ebcabe-db25-47f9-b589-b995cf27f5d1)
 
 ```
 [bands]
