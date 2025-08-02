@@ -9,5 +9,6 @@ dtoverlay=radioberry
 enable_uart=0
 dtoverlay=w1-gpio,gpiopin=14
 ```
+Temperature of internal PA for the sdrberry with the radioberry SDR
 <img width="801" height="477" alt="image" src="https://github.com/user-attachments/assets/ef94e2a2-5b8a-45e4-85b7-5e3592bc75ad" />
 
