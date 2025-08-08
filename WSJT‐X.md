@@ -35,3 +35,6 @@ In the left lower pane the conversations are recorded, you can select the QSO yo
  
 <img width="802" height="494" alt="image" src="https://github.com/user-attachments/assets/204481e5-8c8a-4550-a2af-a1165406805f" />
 
+Sdrberry can request signal report from pskreporter. Press the pskreporter button in the bottom screen of the wsjtx tab and sdrberry will query pskreport with the callsign used by sdrberry.
+
+
