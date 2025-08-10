@@ -11,7 +11,7 @@ For radioberry use
 ./install.sh RDB DSI
 ```
 
-To enable auto start download the crontab and sdrstar.sh file from the install directory to the pi home directory.
+To enable auto start download the crontab and sdrstart.sh file from the install directory to the pi home directory.
 ```
 crontab crontab
 chmod +x sdrstart.sh
