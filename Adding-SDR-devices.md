@@ -1,8 +1,8 @@
 After installation you can add extra SDR devices using a script.
-
+For example pluto sdr
 ```
 sudo chmod +x install_extra_sdr.sh
-install_extra_sdr.sh
+./install_extra_sdr.sh PLT
 ```
 
 ```
