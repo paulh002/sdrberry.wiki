@@ -1,6 +1,7 @@
 After installation you can add extra SDR devices using a script.
 
 ```
+sudo chmod +x install_extra_sdr.sh
 install_extra_sdr.sh
 ```
 
