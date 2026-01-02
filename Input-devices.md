@@ -57,7 +57,7 @@ Bus 001 Device 003: ID 214b:7250 Huasheng Electronics USB2.0 HUB
 Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
 Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
 ```
-Add the device ID to sdrberry_config.cfg input section.
+Add the device ID to sdrberry_config.cfg input section, hiddevice item.
 ```
 [input]
 hiddevice = "413d:553a"
