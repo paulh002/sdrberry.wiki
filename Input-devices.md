@@ -43,6 +43,25 @@ The complete line shoudl look something like this (example from raspberry pi5, b
 ```
 console=serial0,115200 console=tty1 root=PARTUUID=fb78368c-02 rootfstype=ext4 fsck.repair=yes rootwait quiet splash plymouth.ignore-serial-consoles cfg80211.ieee80211_regdom=NL usbhid.mousepoll=2 
 ```
+## Volume HID devices (cheap usb volume rotery encoders)
+Check the device ID by using lsusb
+```
+pi@pi2:~ $ lsusb
+Bus 002 Device 002: ID 090c:1000 Silicon Motion, Inc. - Taiwan (formerly Feiya Technology Corp.) Flash Drive
+Bus 002 Device 001: ID 1d6b:0003 Linux Foundation 3.0 root hub
+Bus 001 Device 004: ID 10c4:ea60 Silicon Labs CP210x UART Bridge
+Bus 001 Device 007: ID 0d8c:0014 C-Media Electronics, Inc. Audio Adapter (Unitek Y-247A)
+Bus 001 Device 009: ID 0bda:c811 Realtek Semiconductor Corp. 802.11ac NIC
+Bus 001 Device 008: ID 413d:553a
+Bus 001 Device 003: ID 214b:7250 Huasheng Electronics USB2.0 HUB
+Bus 001 Device 002: ID 2109:3431 VIA Labs, Inc. Hub
+Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+```
+Add the device ID to sdrberry_config.cfg input section.
+```
+[input]
+hiddevice = "413d:553a"
+```
 
 ## Cat interface
 Sdrberry has implemented a CAT interface based on the FT-891 CAT set but is extended. Sdrberry will check the USB bus if there is a CAT device, 
