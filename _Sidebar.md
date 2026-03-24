@@ -1,1 +1,1 @@
-_Sidebar
+[_Sidebar](https://github.com/paulh002/sdrberry/wiki/Adding-SDR-devices)
