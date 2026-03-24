@@ -37,3 +37,28 @@ sudo vi ./.config/labwc/rc.xml
 <touch deviceName="Goodix Capacitive TouchScreen" mapToOutput="DSI-1"/>
 </labwc_config>
 ```
+
+## Menu entry
+To add Sdrberry to the accessory menu create file below
+```
+vi ~/.local/share/applications/sdrberry.desktop
+
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Sdrberry
+Comment=A fullscreen Wayland application with keyboard/mouse input
+Exec=sh -c "/usr/local/bin/sdrberry >> /home/pi/sdrberry.log 2>&1"
+Icon=utilities-terminal
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+NoDisplay=false
+MimeType=application/x-executable;
+```
+Execute following commands to enable menu item
+```
+sudo chmod +x ~/.local/share/applications/sdrberry.desktop
+update-desktop-database ~/.local/share/applications
+
+```
