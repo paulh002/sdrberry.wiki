@@ -11,7 +11,7 @@
 * [Opening an issue](https://github.com/paulh002/sdrberry/wiki/Opening-an-issue)
 * [Pi Tips](https://github.com/paulh002/sdrberry/wiki/Pi-tips)
 ## Sdrberry wayland
-* [Installation](url)
+* [Installation](https://github.com/paulh002/sdrberry/wiki/Installation-(wayland))
 
 ## Sdrberry Framebuffer
 * [Input-devices](https://github.com/paulh002/sdrberry/wiki/Input-devices)
