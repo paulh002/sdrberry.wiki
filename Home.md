@@ -3,11 +3,12 @@ Sdrberry is a hobby project that as with all Raspberry pi projects need some lin
 In this wiki I want to list several tips in solving common problems.
 
 ## Versions
-### framebuffer
+### Wayland
+The latest version of Sdrberry is based on linux wayland. Device management like screen, mouse and keyboard is executed by wayland and not any more by Sdrberry. This reduces complexities and makes it possible to run other, wayland, software at the same time.
+
+### Framebuffer
 Currently there are two versions of sdrberry. One version is based on linux framebuffer. sdrberry (LVGL) writes directly to the screen framebuffer. This only works when the raspberry operating system is switched to CLI mode. So no graphical user interface.
 The downside of this approach is the support for displays and input devices. This has to be managed by sdrberry and is more limited
-### wayland
-
 
 # tips
 The most easy approach is to install sdrberry on a clean raspberry pi 64 bits Operating system.
