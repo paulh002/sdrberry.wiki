@@ -12,6 +12,7 @@
 * [Pi Tips](https://github.com/paulh002/sdrberry/wiki/Pi-tips)
 ## Sdrberry wayland
 * [Installation](https://github.com/paulh002/sdrberry/wiki/Installation-(wayland))
+* [pi5](https://github.com/paulh002/sdrberry/wiki/Pi5-and-radioberry)
 
 ## Sdrberry Framebuffer
 * [Input-devices](https://github.com/paulh002/sdrberry/wiki/Input-devices)
