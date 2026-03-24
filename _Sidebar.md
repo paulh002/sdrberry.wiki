@@ -1,4 +1,4 @@
-# Sdrberry Generic
+## Sdrberry Generic
 * [Adding-SDR-devices](https://github.com/paulh002/sdrberry/wiki/Adding-SDR-devices)
 * [Audio](https://github.com/paulh002/sdrberry/wiki/Audio)
 * [band-configuration](https://github.com/paulh002/sdrberry/wiki/band-configuration)
@@ -10,9 +10,10 @@
 * [N1MM or Qlog support](https://github.com/paulh002/sdrberry/wiki/N1MM-support)
 * [Opening an issue](https://github.com/paulh002/sdrberry/wiki/Opening-an-issue)
 * [Pi Tips](https://github.com/paulh002/sdrberry/wiki/Pi-tips)
-[text](url)
+## Sdrberry wayland
+[Installation](url)
 
-# Sdrberry Framebuffer
+## Sdrberry Framebuffer
 * [Input-devices](https://github.com/paulh002/sdrberry/wiki/Input-devices)
 * [Installation](https://github.com/paulh002/sdrberry/wiki/Installation)
 * [Screen-resolution](https://github.com/paulh002/sdrberry/wiki/Screen-resolution)
