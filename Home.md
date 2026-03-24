@@ -1,6 +1,15 @@
+## Intro
 Sdrberry is a hobby project that as with all Raspberry pi projects need some linux / pi experience to proper function.
 In this wiki I want to list several tips in solving common problems.
 
+## Versions
+### framebuffer
+Currently there are two versions of sdrberry. One version is based on linux framebuffer. sdrberry (LVGL) writes directly to the screen framebuffer. This only works when the raspberry operating system is switched to CLI mode. So no graphical user interface.
+The downside of this approach is the support for displays and input devices. This has to be managed by sdrberry and is more limited
+### wayland
+
+
+# tips
 The most easy approach is to install sdrberry on a clean raspberry pi 64 bits Operating system.
 I use myself a high quality USB stick from samsung, like the FIT Plus 64 GB. These are very reliable compared to SD cards which will fail most of the times.
 The screen size is optimised for displays of 800x480 with colordepth of 16 colors or 1280 x 720 32 bit colors for Pi Touch2. This can be changed in the configuration file depending on the display used.
