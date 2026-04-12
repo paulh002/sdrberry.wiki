@@ -14,7 +14,7 @@ For radioberry use
 ## Autostart
 To enable auto start create ./.config/labwc/rc.xml autostart.
 ```
-vi ./.config/labwc/rc.xml autostart
+vi ./.config/labwc/autostart
 sdrberry >> /home/pi/sdrberry.log 2>&1
 ```
 Now sdrberry should start after reboot. 
