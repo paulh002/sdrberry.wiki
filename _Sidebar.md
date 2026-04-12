@@ -13,6 +13,7 @@
 ## Sdrberry wayland
 * [Installation](https://github.com/paulh002/sdrberry/wiki/Installation-(wayland))
 * [pi5](https://github.com/paulh002/sdrberry/wiki/Pi5-and-radioberry)
+* [Radioberry pio driver](https://github.com/paulh002/sdrberry/wiki/Radioberry-&-Pi5)
 
 ## Sdrberry Framebuffer
 * [Input-devices](https://github.com/paulh002/sdrberry/wiki/Input-devices)
