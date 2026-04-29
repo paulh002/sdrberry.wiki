@@ -18,6 +18,21 @@ vi ./.config/labwc/autostart
 sdrberry >> /home/pi/sdrberry.log 2>&1
 ```
 Now sdrberry should start after reboot. 
+## Display selection
+Sdrberry will have the main screen on one display.
+The display can be selected during installation.
+In the installation directory is a script disp.sh which list all available display names.
+The display configuration is in sdrberry_settings.cfg
+```
+[screen]
+Display = "DSI-1"
+```
+or
+```
+[screen]
+Display = "HDMI-A-1"
+```
+There are 2 HDMI and DSI interfaces check which one you use for your display
 
 ## Display rotation
 To rotate screen add line below to autostart ./.config/labwc/autostart
