@@ -11,6 +11,7 @@
 * [Opening an issue](https://github.com/paulh002/sdrberry/wiki/Opening-an-issue)
 * [Pi Tips](https://github.com/paulh002/sdrberry/wiki/Pi-tips)
 * [Suppress sudo password](https://github.com/paulh002/sdrberry/wiki/Suppress-password-for-sudo-command)
+* [Tuning](https://github.com/paulh002/sdrberry/wiki/Tuning)
 ## Sdrberry wayland
 * [Installation](https://github.com/paulh002/sdrberry/wiki/Installation-(wayland))
 * [pi5](https://github.com/paulh002/sdrberry/wiki/Pi5-and-radioberry)
