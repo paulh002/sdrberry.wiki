@@ -95,3 +95,10 @@ If you have installed the radioberry driver directly from pa3gsb github reposito
 sudo systemctl stop radioberry
 sudo systemctl disable radioberry
 ```
+
+To test SoapySDR in combination with radioberry driver or other driver you can perform a rate test.
+```
+SoapySDRUtil --args=driver="radioberry" --rate=48000 --direction=TX
+```
+
+
