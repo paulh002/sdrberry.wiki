@@ -89,7 +89,21 @@ pi@pi2:~ $ dmesg |grep radioberry
 [    9.239814] inside loading_radioberry_gateware function
 [   29.537463] inside radioberry_open function
 ```
-
+To check if the driver is correctly loaded execute the modprobe command
+```
+pi@pi1:~ $ sudo modinfo radioberry
+filename:       /lib/modules/6.18.29+rpt-rpi-v8/kernel/drivers/sdr/radioberry.ko
+version:        4.02
+license:        GPL
+description:    Radioberry SDR device driver. (rpi-4)
+author:         Johan Maas - pa3gsb@gmail.com
+srcversion:     A916EB3A993BEC0BE04E980
+alias:          of:N*T*Csdr,radioberryC*
+alias:          of:N*T*Csdr,radioberry
+depends:
+name:           radioberry
+vermagic:       6.18.29+rpt-rpi-v8 SMP preempt mod_unload modversions aarch64
+```
 If you have installed the radioberry driver directly from pa3gsb github repository be sure you switch off the firmware (that simulates the hpsdr protocol) demon. By executing the following commands:
 ```
 sudo systemctl stop radioberry
