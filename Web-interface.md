@@ -3,4 +3,4 @@ In the setup page switch the web interface on, after restart the web page is ava
 
 https://sdrberry.local:8443/
 
-https://github.com/paulh002/sdrberry/blob/master/images/sdrweb1.png
+![alt](https://github.com/paulh002/sdrberry/blob/master/images/sdrweb1.png)
