@@ -25,7 +25,7 @@ Supported CAT commands:
 | SH_VALUE | Adjustable filter width value = 2,500 |
 | SM       | S-meter reading |
 | ST       | Split mode off |
-| TX       | Transmitter off |
+| TX       | Transmitter on/off |
 | BND      | Selected Band |
 | AG       | AF Gain |
 | FT       | Step frequency |
