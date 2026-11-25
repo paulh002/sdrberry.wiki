@@ -14,6 +14,7 @@
 * [Tuning](https://github.com/paulh002/sdrberry/wiki/Tuning)
 * [Audio recording](https://github.com/paulh002/sdrberry/wiki/Transmit-audio-recording)
 * [Web interface](https://github.com/paulh002/sdrberry/wiki/Web-interface)
+* [Cat interface](https://github.com/paulh002/sdrberry/wiki/Cat-interface)
 ## Sdrberry wayland
 * [Installation](https://github.com/paulh002/sdrberry/wiki/Installation-(wayland))
 * [pi5](https://github.com/paulh002/sdrberry/wiki/Pi5-and-radioberry)
