@@ -9,7 +9,7 @@ rate = 921600
 port = 5000
 ```
 Supported CAT commands:
-FA               // VFO-A current frequency
+FA               // VFO-A current frequency<br>
 FB               // VFO-B current frequency
 IS_VALUE         // IF Shift amount
 IS_STAT          // IF shift off
